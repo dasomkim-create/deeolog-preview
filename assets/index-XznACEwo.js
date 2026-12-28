@@ -1,1 +1,0 @@
-import{I as e,jt as n}from"./Tabs-DCEl31Y-.js";import{t}from"./App-BxwHW2lk.js";var r=n(),i=e();r.createRoot(document.getElementById(`root`)).render(i.jsx(t,{}));
