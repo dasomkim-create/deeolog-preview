@@ -1,1 +1,0 @@
-import{n,t}from"./jsx-runtime-Cp4Q_P8J.js";import"./Select-B9dgivT-.js";import{t as e}from"./App-DfCynFoq.js";var r=n(),i=t();r.createRoot(document.getElementById(`root`)).render(i.jsx(e,{}));
