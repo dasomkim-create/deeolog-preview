@@ -1,1 +1,0 @@
-import{It as e,R as n}from"./Tabs-CeNFb_b4.js";import{t}from"./App-BsirIEnU.js";var r=e(),i=n();r.createRoot(document.getElementById(`root`)).render(i.jsx(t,{}));
