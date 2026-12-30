@@ -2405,7 +2405,7 @@ import { Tabs } from '../ui/Tabs'
 import { openWelcome } from './Setup'
 
 /**
- * 처음 열 때 → 로그인 → 로그인한 뒤. 세 장은 피그마 「시작」(2152:29056) 그대로다.
+ * 처음 열 때 → 로그인 → 로그인한 뒤. 세 장은 피그마 「시작」 그대로다.
  * 이메일, 가입, 번호 확인, 비밀번호는 피그마에 아직 없어서 실제 앱의 칸과 문구를 우리 부품으로 옮겼다.
  */
 export type Stage = 'splash' | 'login' | 'email' | 'join' | 'code' | 'forgot' | 'reset' | 'hello'
